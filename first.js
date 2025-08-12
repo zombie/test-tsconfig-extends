@@ -8,3 +8,8 @@ second.alert();
 
 alias.dump();
 aka.dump();
+
+/** @import {Checkbox} from "./fifth.js" */
+/** @type {Checkbox} */
+let cb;
+cb.check();
