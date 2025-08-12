@@ -1,0 +1,12 @@
+{
+  "extends": "./base.json",
+  "include": ["first.js"],
+    
+  "compilerOptions": {
+    "paths": {
+      "aka": [
+        "./third.js"
+      ]
+    }
+  }
+}

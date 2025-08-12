@@ -1,0 +1,15 @@
+{
+  "files": [],
+  
+  "compilerOptions": {
+    "lib": ["es5"],
+    "paths": {
+      "alias": [
+        "./third.js"
+      ],
+      "aka": [
+        "./fourth.js"
+      ]
+    }
+  }
+}
